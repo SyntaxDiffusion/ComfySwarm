@@ -1,0 +1,17 @@
+[project]
+name = "comfyswarm"
+version = "0.1.0"
+description = "A swarm of Claude agents that build ComfyUI workflows live on the canvas."
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = ["claude-agent-sdk>=0.2.189"]
+
+[project.urls]
+Repository = "https://github.com/SyntaxDiffusion/ComfySwarm"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "--import-mode=importlib"
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"

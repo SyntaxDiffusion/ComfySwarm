@@ -1,0 +1,6 @@
+{
+  "name": "comfyswarm",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test tests_js/*.test.js" }
+}
